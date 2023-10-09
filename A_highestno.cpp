@@ -11,10 +11,12 @@ for(i=0;i<n;i++)
 cin>> num[i];
 }
 l=num[0];
-while(l<= num[i])
+for(i=0;i<n;i++){
+if(l<= num[i])
 {
 l=num[i];
 i++;
+}
 }
 cout<<"Largest No Is "<<l<<endl;
 return 0;
